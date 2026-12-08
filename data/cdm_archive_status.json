@@ -4,19 +4,34 @@
   "credentials_configured": true,
   "state": {
     "provider": "spacetrack_cdm_public",
-    "last_started_at": "2026-12-08T05:08:52.327069+00:00",
-    "last_success_at": "2026-12-08T05:08:56.973987+00:00",
-    "last_window_start": "2026-12-06T08:31:05.495087+00:00",
-    "last_window_end": "2026-12-08T05:08:52.327069+00:00",
-    "last_raw_rows": 265,
-    "last_upserted": 265,
+    "last_started_at": "2026-12-08T20:33:14.196415+00:00",
+    "last_success_at": "2026-12-08T20:33:18.956052+00:00",
+    "last_window_start": "2026-12-07T05:08:56.973987+00:00",
+    "last_window_end": "2026-12-08T20:33:14.196415+00:00",
+    "last_raw_rows": 238,
+    "last_upserted": 238,
     "last_error": null,
-    "next_due_at": "2026-12-08T13:08:56.973987+00:00",
+    "next_due_at": "2026-12-09T04:33:18.956052+00:00",
     "lease_owner": null,
     "lease_until": null,
-    "updated_at": "2026-12-08T05:08:56.973987+00:00"
+    "updated_at": "2026-12-08T20:33:18.956052+00:00"
   },
   "recent_runs": [
+    {
+      "id": 377,
+      "provider": "spacetrack_cdm_public",
+      "started_at": "2026-12-08T20:33:14.196415+00:00",
+      "finished_at": "2026-12-08T20:33:18.956052+00:00",
+      "status": "success",
+      "window_start": "2026-12-07T05:08:56.973987+00:00",
+      "window_end": "2026-12-08T20:33:14.196415+00:00",
+      "raw_rows": 238,
+      "upserted_rows": 238,
+      "skipped_rows": 0,
+      "error_rows": 0,
+      "error_text": null,
+      "worker_id": "runnervm5g69j:2536:8709f62a"
+    },
     {
       "id": 376,
       "provider": "spacetrack_cdm_public",
@@ -151,50 +166,35 @@
       "error_rows": 0,
       "error_text": null,
       "worker_id": "runnervm5g69j:2563:d33e9920"
-    },
-    {
-      "id": 367,
-      "provider": "spacetrack_cdm_public",
-      "started_at": "2026-12-02T05:53:19.949810+00:00",
-      "finished_at": "2026-12-02T05:53:24.546705+00:00",
-      "status": "success",
-      "window_start": "2026-11-30T07:00:01.118677+00:00",
-      "window_end": "2026-12-02T05:53:19.949810+00:00",
-      "raw_rows": 180,
-      "upserted_rows": 180,
-      "skipped_rows": 0,
-      "error_rows": 0,
-      "error_text": null,
-      "worker_id": "runnervm5g69j:2814:a28e30e0"
     }
   ],
   "cdm_database": {
     "ok": true,
-    "total_cdm_records": 17673,
-    "unique_targets": 3744,
+    "total_cdm_records": 17742,
+    "unique_targets": 3754,
     "sources": [
       {
         "source": "spacetrack_cdm_public",
-        "count": 17673
+        "count": 17742
       }
     ],
     "object_classes": [
       {
         "object_class": "debris",
-        "count": 10144
+        "count": 10186
       },
       {
         "object_class": "active_satellite",
-        "count": 4941
+        "count": 4957
       },
       {
         "object_class": "inactive_satellite",
-        "count": 2588
+        "count": 2599
       }
     ],
     "tca_min": "2026-06-21T11:35:06.781000+00:00",
-    "tca_max": "2026-12-10T13:43:04.480000+00:00",
+    "tca_max": "2026-12-11T13:00:06.377000+00:00",
     "creation_date_min": "2026-06-21T11:00:55+00:00",
-    "creation_date_max": "2026-12-08T00:29:18+00:00"
+    "creation_date_max": "2026-12-08T13:15:38+00:00"
   }
 }
