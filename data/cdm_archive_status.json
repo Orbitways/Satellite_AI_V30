@@ -4,19 +4,34 @@
   "credentials_configured": true,
   "state": {
     "provider": "spacetrack_cdm_public",
-    "last_started_at": "2026-12-24T15:45:15.595798+00:00",
-    "last_success_at": "2026-12-24T15:45:20.183298+00:00",
-    "last_window_start": "2026-12-23T06:21:44.493313+00:00",
-    "last_window_end": "2026-12-24T15:45:15.595798+00:00",
-    "last_raw_rows": 132,
-    "last_upserted": 132,
+    "last_started_at": "2026-12-24T21:20:20.990202+00:00",
+    "last_success_at": "2026-12-24T21:20:25.442288+00:00",
+    "last_window_start": "2026-12-23T15:45:20.183298+00:00",
+    "last_window_end": "2026-12-24T21:20:20.990202+00:00",
+    "last_raw_rows": 92,
+    "last_upserted": 92,
     "last_error": null,
-    "next_due_at": "2026-12-24T23:45:20.183298+00:00",
+    "next_due_at": "2026-12-25T05:20:25.442288+00:00",
     "lease_owner": null,
     "lease_until": null,
-    "updated_at": "2026-12-24T15:45:20.183298+00:00"
+    "updated_at": "2026-12-24T21:20:25.442288+00:00"
   },
   "recent_runs": [
+    {
+      "id": 409,
+      "provider": "spacetrack_cdm_public",
+      "started_at": "2026-12-24T21:20:20.990202+00:00",
+      "finished_at": "2026-12-24T21:20:25.442288+00:00",
+      "status": "success",
+      "window_start": "2026-12-23T15:45:20.183298+00:00",
+      "window_end": "2026-12-24T21:20:20.990202+00:00",
+      "raw_rows": 92,
+      "upserted_rows": 92,
+      "skipped_rows": 0,
+      "error_rows": 0,
+      "error_text": null,
+      "worker_id": "ip-10-0-133-119:2460:8f6dffe7"
+    },
     {
       "id": 408,
       "provider": "spacetrack_cdm_public",
@@ -151,21 +166,6 @@
       "error_rows": 0,
       "error_text": null,
       "worker_id": "runnervmee2he:2505:d6311285"
-    },
-    {
-      "id": 399,
-      "provider": "spacetrack_cdm_public",
-      "started_at": "2026-12-20T20:09:33.681882+00:00",
-      "finished_at": "2026-12-20T20:09:38.261454+00:00",
-      "status": "success",
-      "window_start": "2026-12-19T14:39:21.001889+00:00",
-      "window_end": "2026-12-20T20:09:33.681882+00:00",
-      "raw_rows": 107,
-      "upserted_rows": 107,
-      "skipped_rows": 0,
-      "error_rows": 0,
-      "error_text": null,
-      "worker_id": "runnervmee2he:2864:a4b1e638"
     }
   ],
   "cdm_database": {
